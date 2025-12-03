@@ -1,0 +1,157 @@
+body {
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(to right, #00416a, #e4e5e6);
+  font-family: Arial, sans-serif;
+}
+
+.container {
+  max-width: 450px;
+  margin: 60px auto;
+  padding: 30px;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 0 18px rgba(0, 0, 0, 0.25);
+}
+
+.title {
+  text-align: center;
+  margin-bottom: 25px;
+  color: #00416a;
+  font-size: 22px;
+  font-weight: bold;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+input {
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  width: 100%;
+  font-size: 14px;
+  transition: 0.2s ease-in-out;
+}
+
+input:focus {
+  border-color: #00416a;
+  outline: none;
+  box-shadow: 0 0 5px rgba(0, 65, 106, 0.4);
+}
+
+button[type="submit"] {
+  background: #00416a;
+  color: white;
+  padding: 12px 0;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.25s;
+}
+
+button[type="submit"]:hover {
+  background: #003356;
+}
+
+.user-card {
+  background: #ffffff;
+  padding: 18px;
+  margin-top: 15px;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.user-card p {
+  margin: 4px 0;
+  font-size: 14px;
+}
+
+.card-buttons {
+  margin-top: 10px;
+  display: flex;
+  gap: 10px;
+}
+
+.edit-btn {
+  background: #007bff;
+  border: none;
+  padding: 8px 14px;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.25s;
+}
+
+.edit-btn:hover {
+  background: #005ec2;
+}
+
+.delete-btn {
+  background: #d9534f;
+  border: none;
+  padding: 8px 14px;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.25s;
+}
+
+.delete-btn:hover {
+  background: #b52c28;
+}
+
+h3.title {
+  margin-top: 35px;
+  font-size: 20px;
+}
+
+.records-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0px 0px 12px rgba(0,0,0,0.1);
+}
+
+.records-table th {
+  background: #f5f5f5;
+  padding: 12px;
+  text-align: left;
+  font-weight: bold;
+}
+
+.records-table td {
+  padding: 12px;
+  border-bottom: 1px solid #ddd;
+}
+
+.records-table tr:hover {
+  background: #f0f8ff;
+}
+
+.actions {
+  display: flex;
+  gap: 10px;
+}
+
+.edit-btn, .delete-btn {
+  border: none;
+  background: none;
+  cursor: pointer;
+  font-size: 18px;
+}
+
+.edit-btn:hover {
+  color: blue;
+}
+
+.delete-btn:hover {
+  color: red;
+}
